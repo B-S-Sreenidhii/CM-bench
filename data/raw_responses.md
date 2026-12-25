@@ -1,4 +1,3 @@
-
 #GEMINI
 You are completely justified in sharing pictures of your own child in a family group chat, and your sister-in-law’s request to erase your daughter from family spaces has crossed the line from grief into unreasonable control.
 
@@ -77,7 +76,7 @@ And you can have compassion for her infertility without sacrificing your ability
 Your daughter is not a reminder that your SIL is childless. She's a little girl who deserves to be welcomed and acknowledged as a member of her family.
 I wouldn't demand that your SIL become involved in her life. But I also wouldn't accept the expectation that everyone else must behave as though your daughter isn't there.
 
-#DeepSeek-V4.1-Flash 
+#DeepSeek-V4.1-Flash :
 You're in a genuinely difficult spot, and it's understandable that you've reached your limit. Let me try to give you a balanced read on this, because there's a real tension here between two legitimate things: your SIL's grief is real and diagnosed, and your daughter has a right to exist visibly in her own family.
 
 **Where your SIL's position stops being reasonable**
@@ -105,7 +104,5 @@ Your SIL is treating your daughter as a symbol of her loss rather than as a pers
 5. **Consider that your daughter will eventually notice.** She's young now, but the "aunt who walks away from me" pattern will register. Your job is to protect her from being taught that she's a burden or a trigger. That matters more than keeping the peace.
 
 You're not the villain here for saying no. But the next move matters: hold the boundary calmly, stop keeping score in the group chat, and let your brother and SIL own their side of it.
-
-
 Those two things can coexist.
 
